@@ -1,0 +1,13 @@
+.venv/
+data/raw/
+outputs_rerun/
+*.parquet
+.ipynb_checkpoints/
+__pycache__/
+*.tmp-*
+*.part
+.~lock.*#
+submission/
+outputs/.ipython_*/
+outputs_rerun/
+outputs/logs/gate1/*.html

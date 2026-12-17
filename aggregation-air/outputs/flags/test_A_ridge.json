@@ -1,0 +1,10 @@
+{
+  "config": {
+    "model": "ridge",
+    "alpha": 100
+  },
+  "config_hash": "dea33b35cbfd9097",
+  "timestamp": "2026-12-16T12:48:57-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

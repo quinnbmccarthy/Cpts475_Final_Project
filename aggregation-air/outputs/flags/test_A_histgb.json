@@ -1,0 +1,12 @@
+{
+  "config": {
+    "model": "histgb",
+    "learning_rate": 0.05,
+    "max_iter": 600,
+    "max_leaf_nodes": 31
+  },
+  "config_hash": "33e80af3532c28d8",
+  "timestamp": "2026-12-16T12:50:20-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

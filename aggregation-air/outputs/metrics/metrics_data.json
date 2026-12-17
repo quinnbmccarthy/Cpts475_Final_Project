@@ -1,0 +1,259 @@
+{
+  "_meta": {
+    "cores": 24,
+    "notebook": "01_load_and_clean",
+    "run_mode": "normal"
+  },
+  "raw": {
+    "rows": 3242020,
+    "columns": 29,
+    "proposal_rows": 3242020,
+    "proposal_columns": 29,
+    "matches_proposal": true
+  },
+  "raw_value_counts": {
+    "Sample Duration": {
+      "1 HOUR": 1502868,
+      "24-HR BLK AVG": 1481678,
+      "24 HOUR": 257474
+    },
+    "Pollutant Standard": {
+      "PM25 24-hour 2012": 1739152,
+      "nan": 1502868
+    },
+    "Event Type": {
+      "None": 2510601,
+      "Included": 731036,
+      "Excluded": 383
+    }
+  },
+  "dedup": {
+    "partial_1hour_rows_dropped": 20630,
+    "duration_used": {
+      "24-HR BLK AVG": 943654,
+      "24 HOUR": 229829
+    }
+  },
+  "outliers": {
+    "clamped_to_zero": 4199,
+    "dropped_below_-5": 7,
+    "dropped_above_1000": 0,
+    "dropped_nan": 0,
+    "iqr_flagged": 18280
+  },
+  "completeness": {
+    "sites_before": 1078,
+    "sites_eligible": 635
+  },
+  "subset": {
+    "rbar": 1409.3669291338583,
+    "K": 248,
+    "eligible_per_region": {
+      "Northwest": 25,
+      "West": 102,
+      "Southwest": 57,
+      "Northern Rockies and Plains": 43,
+      "Upper Midwest": 62,
+      "Ohio Valley": 102,
+      "South": 67,
+      "Southeast": 65,
+      "Northeast": 112
+    },
+    "alloc": {
+      "Northwest": 12,
+      "West": 38,
+      "Southwest": 23,
+      "Northern Rockies and Plains": 18,
+      "Upper Midwest": 24,
+      "Ohio Valley": 38,
+      "South": 27,
+      "Southeast": 26,
+      "Northeast": 42
+    },
+    "largest_region": "Northeast",
+    "adjust_sites_in_largest": 0,
+    "rows_selected": 349428
+  },
+  "region_failure": {
+    "empty_regions": [],
+    "occurred": false
+  },
+  "covariates": {
+    "o3": {
+      "duration_chosen": "8-HR RUN AVG BEGIN HOUR",
+      "value_counts": {
+        "8-HR RUN AVG BEGIN HOUR | Ozone 8-hour 2015": 1548279
+      },
+      "unit": "ppm",
+      "site_days": 1505176
+    },
+    "co": {
+      "duration_chosen": "1 HOUR",
+      "value_counts": {
+        "1 HOUR | CO 1-hour 1971": 318328,
+        "8-HR RUN AVG END HOUR | CO 8-hour 1971": 318232
+      },
+      "unit": "ppm",
+      "site_days": 316089
+    },
+    "no2": {
+      "duration_chosen": "1 HOUR",
+      "value_counts": {
+        "1 HOUR | NO2 1-hour 2010": 626056
+      },
+      "unit": "ppb",
+      "site_days": 614544
+    },
+    "so2": {
+      "duration_chosen": "1 HOUR",
+      "value_counts": {
+        "1 HOUR | SO2 1-hour 2010": 555049,
+        "3-HR BLK AVG | SO2 3-hour 1971": 554124
+      },
+      "unit": "ppb",
+      "site_days": 554348
+    },
+    "temp": {
+      "duration_chosen": "1 HOUR",
+      "value_counts": {
+        "1 HOUR | nan": 1382300
+      },
+      "unit": "\u00b0F",
+      "site_days": 1275954
+    },
+    "rh": {
+      "duration_chosen": "1 HOUR",
+      "value_counts": {
+        "1 HOUR | nan": 601341
+      },
+      "unit": "%",
+      "site_days": 599884
+    },
+    "wind": {
+      "speed_code": "61103",
+      "direction_code": "61104",
+      "fallback_used": false,
+      "duration_speed": "1 HOUR",
+      "duration_direction": "1 HOUR",
+      "site_days": 896516,
+      "value_counts_speed": {
+        "1 HOUR | nan": 928678
+      },
+      "value_counts_direction": {
+        "1 HOUR | nan": 930184,
+        "30 MINUTE | nan": 792
+      }
+    }
+  },
+  "match_rates": {
+    "o3": {
+      "site": 0.5484677816316952,
+      "county": 0.24382705450049796,
+      "total": 0.7922948361321932
+    },
+    "co": {
+      "site": 0.2225122199709239,
+      "county": 0.195980287784608,
+      "total": 0.4184925077555319
+    },
+    "no2": {
+      "site": 0.3347699669173621,
+      "county": 0.20259109172705106,
+      "total": 0.5373610586444132
+    },
+    "so2": {
+      "site": 0.24161772954657326,
+      "county": 0.2777539292787069,
+      "total": 0.5193716588252801
+    },
+    "temp": {
+      "site": 0.6030083450667949,
+      "county": 0.14862861590942913,
+      "total": 0.751636960976224
+    },
+    "rh": {
+      "site": 0.29087823528738393,
+      "county": 0.1982869146147418,
+      "total": 0.4891651499021258
+    },
+    "u": {
+      "site": 0.3955006467712948,
+      "county": 0.15700230090319037,
+      "total": 0.5525029476744852
+    },
+    "v": {
+      "site": 0.3955006467712948,
+      "county": 0.15700230090319037,
+      "total": 0.5525029476744852
+    }
+  },
+  "final": {
+    "rows": 349428,
+    "sites": 248,
+    "year_share": {
+      "2021": 0.24710956191261146,
+      "2022": 0.2504493057224951,
+      "2023": 0.2510645969985233,
+      "2024": 0.25137653536637017
+    },
+    "sites_per_region": {
+      "Northwest": 12,
+      "West": 38,
+      "Southwest": 23,
+      "Northern Rockies and Plains": 18,
+      "Upper Midwest": 24,
+      "Ohio Valley": 38,
+      "South": 27,
+      "Southeast": 26,
+      "Northeast": 42
+    },
+    "mean_pm25": 7.865344601272175
+  },
+  "funnel": [
+    {
+      "step": "raw rows (4 x daily_88101)",
+      "rows": 3242020
+    },
+    {
+      "step": "Parameter Code == 88101",
+      "rows": 3242020
+    },
+    {
+      "step": "contiguous US (drop AK, HI, PR, VI, GU, MP, AS, CC, 80)",
+      "rows": 3168936
+    },
+    {
+      "step": "(a) one Event Type per sample",
+      "rows": 3168559
+    },
+    {
+      "step": "(b) drop Pollutant Standard duplicates",
+      "rows": 3168559
+    },
+    {
+      "step": "(c) best Sample Duration per site-day (1 HOUR needs >=18 obs)",
+      "rows": 1507664
+    },
+    {
+      "step": "(d) mean across POCs -> site-days",
+      "rows": 1173483
+    },
+    {
+      "step": "tidy: parsed dates, unique (site, date), sorted",
+      "rows": 1173483
+    },
+    {
+      "step": "outliers: drop < -5 or > 1000 (clamp [-5,0) to 0)",
+      "rows": 1173476
+    },
+    {
+      "step": "sites with >= 85% of 1461 days valid",
+      "rows": 894948
+    },
+    {
+      "step": "subset: allocated sites (seed 42)",
+      "rows": 349428
+    }
+  ],
+  "runtime_s": 47.3
+}

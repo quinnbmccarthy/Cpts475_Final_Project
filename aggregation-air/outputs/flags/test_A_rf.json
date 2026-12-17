@@ -1,0 +1,12 @@
+{
+  "config": {
+    "model": "rf",
+    "max_depth": 20,
+    "min_samples_leaf": 5,
+    "n_estimators": 200
+  },
+  "config_hash": "13879db3957a8cb3",
+  "timestamp": "2026-12-16T12:50:16-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

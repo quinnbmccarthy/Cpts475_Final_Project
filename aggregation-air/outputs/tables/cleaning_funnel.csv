@@ -1,0 +1,12 @@
+step,rows
+raw rows (4 x daily_88101),3242020
+Parameter Code == 88101,3242020
+"contiguous US (drop AK, HI, PR, VI, GU, MP, AS, CC, 80)",3168936
+(a) one Event Type per sample,3168559
+(b) drop Pollutant Standard duplicates,3168559
+(c) best Sample Duration per site-day (1 HOUR needs >=18 obs),1507664
+(d) mean across POCs -> site-days,1173483
+"tidy: parsed dates, unique (site, date), sorted",1173483
+"outliers: drop < -5 or > 1000 (clamp [-5,0) to 0)",1173476
+sites with >= 85% of 1461 days valid,894948
+subset: allocated sites (seed 42),349428

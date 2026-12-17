@@ -1,0 +1,13 @@
+{
+  "config": {
+    "n_estimators": 200,
+    "max_depth": 20,
+    "min_samples_leaf": 5,
+    "fit_rows": "train+val",
+    "threshold": 0.6050159998332948
+  },
+  "config_hash": "82174790c2a7f626",
+  "timestamp": "2026-12-16T12:47:54-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

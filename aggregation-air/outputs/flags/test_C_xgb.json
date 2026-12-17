@@ -1,0 +1,15 @@
+{
+  "config": {
+    "n_estimators": 400,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "min_child_weight": 10,
+    "scale_pos_weight": 146.507565,
+    "fit_rows": "train+val",
+    "threshold": 0.9141827821731567
+  },
+  "config_hash": "fe606fa795b3ab10",
+  "timestamp": "2026-12-16T12:47:59-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

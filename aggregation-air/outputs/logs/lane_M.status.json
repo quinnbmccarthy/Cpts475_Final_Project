@@ -1,0 +1,14 @@
+{
+  "state": "pass",
+  "task": "T19-T21",
+  "notebook": "notebooks\\07_evaluation_and_figures.ipynb",
+  "pid": 30592,
+  "started": "2026-12-16T12:56:29-08:00",
+  "heartbeat": "2026-12-16T12:57:07-08:00",
+  "exit_code": 0,
+  "cores": 24,
+  "mode": "normal",
+  "out": "C:\\Users\\Quinn\\Documents\\GitHub\\Cpt_s 475 data science\\aggregation-air\\outputs",
+  "finished": "2026-12-16T12:57:07-08:00",
+  "duration_s": 37.9
+}

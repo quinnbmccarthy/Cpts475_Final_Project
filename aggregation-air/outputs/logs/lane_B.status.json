@@ -1,0 +1,14 @@
+{
+  "state": "pass",
+  "task": "T15-T16",
+  "notebook": "notebooks\\05_time_series_models.ipynb",
+  "pid": 20168,
+  "started": "2026-12-16T12:43:26-08:00",
+  "heartbeat": "2026-12-16T12:44:25-08:00",
+  "exit_code": 0,
+  "cores": 7,
+  "mode": "normal",
+  "out": "C:\\Users\\Quinn\\Documents\\GitHub\\Cpt_s 475 data science\\aggregation-air\\outputs",
+  "finished": "2026-12-16T12:44:25-08:00",
+  "duration_s": 58.9
+}

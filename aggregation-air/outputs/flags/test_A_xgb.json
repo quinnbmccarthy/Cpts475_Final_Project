@@ -1,0 +1,14 @@
+{
+  "config": {
+    "model": "xgb",
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "n_estimators": 130,
+    "subsample": 0.8,
+    "tuned_n_estimators_cap": 1000
+  },
+  "config_hash": "9f50a8354d94a5ec",
+  "timestamp": "2026-12-16T12:50:21-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

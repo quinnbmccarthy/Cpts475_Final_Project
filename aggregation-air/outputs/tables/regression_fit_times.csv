@@ -1,0 +1,7 @@
+order,model,final_fit_seconds,tuning_seconds
+1,baseline,0.033,0.026
+2,linear,0.545,0.466
+3,ridge,0.25,0.832
+4,rf,78.756,352.252
+5,histgb,3.327,19.271
+6,xgb,1.051,4.558

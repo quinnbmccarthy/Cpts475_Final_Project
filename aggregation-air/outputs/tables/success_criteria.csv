@@ -1,0 +1,6 @@
+id,label,criterion,computation,value,target,verdict
+1,Variance Explained Target,The top-performing predictive model achieves R² ≥ 0.85 on the unobserved chronological test set.,Champion test R²,0.3554600660460596,>= 0.85,Not met
+2,Error Reduction Target,The champion model demonstrates at least a 15% reduction in RMSE relative to the historical seasonal baseline model.,(RMSE_base − RMSE_champ) / RMSE_base,0.18945009263267723,>= 0.15,Met
+3,Absolute Accuracy Target,MAE remains below 20% of the test set's mean PM2.5 concentration.,MAE_champ / mean(test PM2.5),0.31398692517502785,< 0.20,Not met
+4,Pattern Identification,The analysis successfully isolates at least three statistically significant environmental/temporal features driving elevated pollution levels.,"Features in the champion's top 10 permutation importance with robust OLS p < 0.05, excluding PM2.5 lag/rolling features",10.0,>= 3,Met
+5,Spatial-Temporal Insights,Demonstrates statistically significant seasonal and geographic variance across target U.S. regions.,"max(Kruskal–Wallis p, season and region)",0.0,< 0.05,Met

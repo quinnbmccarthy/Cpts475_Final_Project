@@ -1,0 +1,30 @@
+{
+  "site_id": "420710007",
+  "rows": [
+    {
+      "date": "2024-09-18",
+      "diff_sarima": 0.0,
+      "diff_prophet": 8.881784197001252e-16
+    },
+    {
+      "date": "2024-10-27",
+      "diff_sarima": 0.0,
+      "diff_prophet": 0.0
+    },
+    {
+      "date": "2024-11-17",
+      "diff_sarima": 0.0,
+      "diff_prophet": 0.0
+    },
+    {
+      "date": "2024-12-05",
+      "diff_sarima": 0.0,
+      "diff_prophet": 0.0
+    },
+    {
+      "date": "2024-12-30",
+      "diff_sarima": 0.0,
+      "diff_prophet": 0.0
+    }
+  ]
+}

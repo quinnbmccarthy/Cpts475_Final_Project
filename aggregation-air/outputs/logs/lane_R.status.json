@@ -1,0 +1,88 @@
+{
+  "state": "fail",
+  "task": "T25",
+  "notebook": "",
+  "pid": 31784,
+  "started": "2026-12-16T13:12:49-08:00",
+  "heartbeat": "2026-12-16T15:36:01-08:00",
+  "exit_code": 1,
+  "mode": "rerun",
+  "out": "C:\\Users\\Quinn\\Documents\\GitHub\\Cpt_s 475 data science\\aggregation-air\\outputs_rerun",
+  "notebooks": {
+    "01": {
+      "notebook": "01_load_and_clean",
+      "cores": 24,
+      "pid": 18664,
+      "state": "pass",
+      "started": "2026-12-16T13:12:50-08:00",
+      "exit_code": 0,
+      "duration_s": 64.1,
+      "finished": "2026-12-16T13:14:00-08:00"
+    },
+    "03": {
+      "notebook": "03_feature_engineering",
+      "cores": 24,
+      "pid": 27456,
+      "state": "pass",
+      "started": "2026-12-16T13:14:00-08:00",
+      "exit_code": 0,
+      "duration_s": 9.8,
+      "finished": "2026-12-16T13:14:10-08:00"
+    },
+    "04": {
+      "notebook": "04_regression_models",
+      "cores": 12,
+      "pid": 10628,
+      "state": "pass",
+      "started": "2026-12-16T13:14:10-08:00",
+      "exit_code": 0,
+      "duration_s": 470.4,
+      "finished": "2026-12-16T13:22:10-08:00"
+    },
+    "05": {
+      "notebook": "05_time_series_models",
+      "cores": 7,
+      "pid": 30652,
+      "state": "pass",
+      "started": "2026-12-16T13:14:10-08:00",
+      "exit_code": 0,
+      "duration_s": 60.4,
+      "finished": "2026-12-16T13:15:20-08:00"
+    },
+    "02": {
+      "notebook": "02_eda_and_visualization",
+      "cores": 5,
+      "pid": 9972,
+      "state": "pass",
+      "started": "2026-12-16T13:14:10-08:00",
+      "exit_code": 0,
+      "duration_s": 14.6,
+      "finished": "2026-12-16T13:14:30-08:00"
+    },
+    "06": {
+      "notebook": "06_aqi_classification",
+      "cores": 5,
+      "pid": 5124,
+      "state": "pass",
+      "started": "2026-12-16T13:14:30-08:00",
+      "exit_code": 0,
+      "duration_s": 129.0,
+      "finished": "2026-12-16T13:16:40-08:00"
+    },
+    "07": {
+      "notebook": "07_evaluation_and_figures",
+      "cores": 24,
+      "pid": 8420,
+      "state": "pass",
+      "started": "2026-12-16T13:22:10-08:00",
+      "exit_code": 0,
+      "duration_s": 37.6,
+      "finished": "2026-12-16T13:22:50-08:00"
+    }
+  },
+  "phase": "done",
+  "rerun_total_s": 600.2,
+  "finished": "2026-12-16T15:36:01-08:00",
+  "gate11": "FAIL",
+  "gate11_note": "3 leaves > 1e-3, all wall-clock timings not listed in NONDETERMINISTIC_KEYS (lanes.clf.runtime_seconds, lanes.eda.runtime_seconds, lanes.ts.fit_wall_seconds); 6 other leaves differ <= 4.4e-16; cores match, git diff clean, 10/10 flags"
+}

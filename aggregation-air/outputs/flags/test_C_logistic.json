@@ -1,0 +1,11 @@
+{
+  "config": {
+    "C": 10.0,
+    "fit_rows": "train+val",
+    "threshold": 0.9935418367385864
+  },
+  "config_hash": "788a211702a4c1d2",
+  "timestamp": "2026-12-16T12:47:31-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

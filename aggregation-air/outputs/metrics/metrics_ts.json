@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "cores": 7,
+    "notebook": "05_time_series_models",
+    "run_mode": "normal"
+  },
+  "models": {
+    "sarima": {
+      "test": {
+        "mae": 2.7375076140083783,
+        "rmse": 4.330270880419305,
+        "r2": 0.49185943030035606,
+        "mape": 40.99359117390703,
+        "medae": 1.8149779433704634,
+        "n": 3284
+      },
+      "config": {
+        "d": 0,
+        "pq_grid": [
+          0,
+          1,
+          2
+        ],
+        "selection": "AIC on train+val",
+        "seasonal_order": [
+          1,
+          0,
+          1,
+          7
+        ],
+        "exog": "annual Fourier K=2 from calendar",
+        "trend": "c",
+        "enforce_stationarity": false,
+        "enforce_invertibility": false,
+        "fit": "train+val",
+        "predict": "res.apply(refit=False), dynamic=False"
+      }
+    },
+    "prophet": {
+      "test": {
+        "mae": 2.8920138072638353,
+        "rmse": 4.481939842177527,
+        "r2": 0.4556405242649727,
+        "mape": 39.36116747169914,
+        "medae": 1.9312888947525644,
+        "n": 3284
+      },
+      "config": {
+        "weekly_seasonality": true,
+        "yearly_seasonality": true,
+        "regressors": [
+          "pm25_lag1"
+        ],
+        "lag1_first_day_fill": 6.6,
+        "fit": "train+val",
+        "uncertainty_samples": 0
+      }
+    }
+  },
+  "persistence_reference": {
+    "test": {
+      "mae": 2.8906973203410478,
+      "rmse": 4.725111490026352,
+      "r2": 0.39496867345942877,
+      "mape": 40.31016444679975,
+      "medae": 1.7999999999999998,
+      "n": 3284
+    }
+  },
+  "sites_completed": 18,
+  "sites_excluded": [],
+  "fallback_sites": [],
+  "fixed_order_sites": [],
+  "order_counts": {
+    "(1, 0, 2)": 9,
+    "(2, 0, 2)": 8,
+    "(0, 0, 2)": 1
+  },
+  "convergence_warnings_chosen_fits": 1,
+  "one_step_check": {
+    "dates": [
+      "2024-09-18",
+      "2024-10-27",
+      "2024-11-17",
+      "2024-12-05",
+      "2024-12-30"
+    ],
+    "site_id": "420710007",
+    "max_abs_diff_sarima": 0.0,
+    "max_abs_diff_prophet": 8.881784197001252e-16
+  },
+  "n_test_rows": 3284,
+  "fit_wall_seconds": 46.2,
+  "runtime_s": 48.1
+}

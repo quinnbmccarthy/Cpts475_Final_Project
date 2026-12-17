@@ -1,0 +1,82 @@
+/* Print stylesheet for final_report.md -> HTML (pandoc) -> PDF (headless Chrome). */
+@page { size: Letter; margin: 0.55in 0.65in 0.55in 0.65in; }
+
+html { font-size: 10.5pt; }
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  line-height: 1.18;
+  color: #111;
+  /* no ligature glyphs, so text extraction never splits words such as "Official" */
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+header#title-block-header { display: none; }
+
+h1 {
+  font-size: 16pt;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0 0 0.06in 0;
+}
+.byline p { text-align: center; font-size: 11.5pt; margin: 0.02in 0; }
+.byline-sub p { text-align: center; font-size: 10pt; color: #333; margin: 0 0 0.12in 0; }
+
+h2 {
+  font-size: 12.5pt;
+  margin: 0.14in 0 0.04in 0;
+  padding-bottom: 1px;
+  border-bottom: 1px solid #999;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+h3 {
+  font-size: 11pt;
+  margin: 0.08in 0 0.03in 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+p { margin: 0.03in 0 0.05in 0; text-align: justify; hyphens: auto; }
+ul, ol { margin: 0.02in 0 0.05in 0; padding-left: 0.25in; }
+li { margin: 0.01in 0; text-align: justify; }
+blockquote { margin: 0.04in 0.3in; font-style: italic; color: #222; }
+code { font-family: Consolas, "Courier New", monospace; font-size: 0.88em; }
+
+/* Figures: pandoc emits <figure><img><figcaption> for a lone image paragraph.
+   Height is set per figure in build_report.py; width follows the aspect ratio. */
+figure { margin: 0.06in auto 0.08in auto; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+figure img { max-width: 100%; width: auto; }
+figcaption { font-size: 9pt; font-style: italic; margin-top: 0.02in; text-align: center; line-height: 1.2; }
+
+/* Two figures side by side, each with its own number and caption. */
+.pair { display: flex; gap: 0.18in; align-items: flex-start; break-inside: avoid; page-break-inside: avoid; margin: 0.06in 0 0.08in 0; }
+.pair > div { min-width: 0; }
+.pair figure { margin: 0; }
+.pair figure img { width: 100%; height: auto; }
+
+/* Tables: pandoc puts the ": Table N. ..." caption in <caption>. */
+table {
+  border-collapse: collapse;
+  margin: 0.03in auto 0.08in auto;
+  font-size: 8.5pt;
+  line-height: 1.15;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+th, td { padding: 1.5px 5px; border-bottom: 1px solid #ccc; vertical-align: top; }
+thead th { border-top: 1.5px solid #333; border-bottom: 1.2px solid #333; background: #f3f3f3; }
+tbody tr:last-child td { border-bottom: 1.5px solid #333; }
+td { text-align: left; }
+table caption { caption-side: top; font-size: 9pt; font-style: italic; text-align: left; padding-bottom: 2px; }
+
+.small { font-size: 9pt; }
+.refs p { text-align: left; padding-left: 0.3in; text-indent: -0.3in; margin: 0.01in 0; font-size: 8.8pt; line-height: 1.15; }
+
+/* Narrow tables floated right of the paragraph that follows them. */
+.floatr { float: right; margin: 0.02in 0 0.04in 0.15in; max-width: 52%; }
+.floatr table { margin: 0; }
+h2, h3 { clear: both; }

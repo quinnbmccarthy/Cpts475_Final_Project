@@ -1,0 +1,134 @@
+
+===== 2026-12-16T12:51:06-08:00 attempt 1: C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=aa475 --ExecutePreprocessor.timeout=7200 --inplace C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb
+[NbConvertApp] Converting notebook C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb to notebook
+C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\__main__.py", line 5, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\jupyter_core\application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\traitlets\config\application.py", line 1080, in launch_instance
+    app.start()
+    ~~~~~~~~~^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 426, in start
+    self.convert_notebooks()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 603, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 569, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources, input_buffer=input_buffer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 493, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources=resources
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 200, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 219, in from_file
+    return self.from_notebook_node(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        nbformat.read(file_stream, as_version=4), resources=resources, **kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\exporters\notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 352, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\preprocessors\base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\preprocessors\execute.py", line 111, in preprocess
+    self.preprocess_cell(cell, resources, index)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbconvert\preprocessors\execute.py", line 132, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+def seg_table(by):
+    rows = []
+    for key, g in pr.groupby(by, sort=True):
+        for m in REF:
+            r = regression_metrics(g["y"], g[m])
+            rows.append({"segment": key, "model": m, "rmse": r["rmse"], "mae": r["mae"], "n": r["n"]})
+    return pd.DataFrame(rows)
+
+
+seg_season = seg_table("season")
+seg_region = seg_table("region")
+pr["extreme"] = np.where(pr["y"] >= C.UNHEALTHY, "extreme (≥ 35.5)", "not extreme")
+seg_extreme = seg_table("extreme")
+for name, t in (("season", seg_season), ("region", seg_region), ("extreme", seg_extreme)):
+    write_csv(C.TABLES / f"eval_segments_{name}.csv", t)
+segments = {name: {str(seg): {m: {"rmse": float(r.rmse), "mae": float(r.mae), "n": int(r.n)}
+                              for r in g.itertuples()} for seg, g in t.groupby("segment")}
+            for name, t in (("season", seg_season), ("region", seg_region), ("extreme", seg_extreme))}
+seg_extreme.pivot(index="model", columns="segment", values="rmse").loc[REF].round(3)
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mNameError[39m                                 Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[6][39m[32m, line 16[39m
+[32m     12[39m pr[[33m"extreme"[39m] = np.where(pr[[33m"y"[39m] >= C.UNHEALTHY, [33m"extreme (≥ 35.5)"[39m, [33m"not extreme"[39m)
+[32m     13[39m seg_extreme = seg_table([33m"extreme"[39m)
+[32m     14[39m [38;5;28;01mfor[39;00m name, t [38;5;28;01min[39;00m (([33m"season"[39m, seg_season), ([33m"region"[39m, seg_region), ([33m"extreme"[39m, seg_extreme)):
+[32m     15[39m     write_csv(C.TABLES / f"eval_segments_{name}.csv", t)
+[32m---> [39m[32m16[39m segments = {name: {str(seg): {m: {"rmse": float(r.rmse), "mae": float(r.mae), "n": int(r.n)}
+[32m     17[39m                               [38;5;28;01mfor[39;00m r [38;5;28;01min[39;00m g.itertuples()} [38;5;28;01mfor[39;00m seg, g [38;5;28;01min[39;00m t.groupby([33m"segment"[39m)}
+[32m     18[39m             [38;5;28;01mfor[39;00m name, t [38;5;28;01min[39;00m (([33m"season"[39m, seg_season), ([33m"region"[39m, seg_region), ([33m"extreme"[39m, seg_extreme))}
+[32m     19[39m seg_extreme.pivot(index=[33m"model"[39m, columns=[33m"segment"[39m, values=[33m"rmse"[39m).loc[REF].round([32m3[39m)
+
+[31mNameError[39m: name 'm' is not defined
+
+
+===== 2026-12-16T12:52:53-08:00 attempt 1: C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=aa475 --ExecutePreprocessor.timeout=7200 --inplace C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb
+[NbConvertApp] Converting notebook C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb to notebook
+C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 85723 bytes to C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb
+
+===== 2026-12-16T12:55:22-08:00 attempt 1: C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=aa475 --ExecutePreprocessor.timeout=7200 --inplace C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb
+[NbConvertApp] Converting notebook C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb to notebook
+C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 86742 bytes to C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb
+
+===== 2026-12-16T12:56:34-08:00 attempt 1: C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=aa475 --ExecutePreprocessor.timeout=7200 --inplace C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb
+[NbConvertApp] Converting notebook C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb to notebook
+C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 87108 bytes to C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\07_evaluation_and_figures.ipynb

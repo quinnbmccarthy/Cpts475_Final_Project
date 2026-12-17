@@ -1,0 +1,5 @@
+condition,occurred,detail
+no_model_beat_baseline,False,"{""baseline"": 6.784113566186459, ""linear"": 5.021664659204119, ""ridge"": 5.021296965692451, ""rf"": 5.323374509926816, ""histgb"": 5.5345510720331585, ""xgb"": 5.498862622641832}"
+test_r2_below_0_50,True,"{""champion_test_r2"": 0.3554600660460596}"
+region_excluded,False,"{""cleaned_empty_regions"": [], ""panel_empty_regions"": []}"
+no_coherent_driver_links,False,"{""criterion4_count_excluding_history"": 10}"

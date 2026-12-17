@@ -1,0 +1,11 @@
+{
+  "config": {
+    "score": "pm25_lag1",
+    "fit_rows": "none",
+    "threshold": 34.0
+  },
+  "config_hash": "322b5b18148a48e0",
+  "timestamp": "2026-12-16T12:47:30-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

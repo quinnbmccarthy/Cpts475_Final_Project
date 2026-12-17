@@ -1,0 +1,10 @@
+{
+  "config": {
+    "model": "linear",
+    "standardize": true
+  },
+  "config_hash": "c57834cfc241a994",
+  "timestamp": "2026-12-16T12:48:57-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

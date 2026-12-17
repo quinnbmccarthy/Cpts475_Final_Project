@@ -1,0 +1,14 @@
+{
+  "state": "pass",
+  "task": "T12-T14",
+  "notebook": "notebooks\\04_regression_models.ipynb",
+  "pid": 12064,
+  "started": "2026-12-16T12:42:24-08:00",
+  "heartbeat": "2026-12-16T12:50:22-08:00",
+  "exit_code": 0,
+  "cores": 12,
+  "mode": "normal",
+  "out": "C:\\Users\\Quinn\\Documents\\GitHub\\Cpt_s 475 data science\\aggregation-air\\outputs",
+  "finished": "2026-12-16T12:50:22-08:00",
+  "duration_s": 477.3
+}

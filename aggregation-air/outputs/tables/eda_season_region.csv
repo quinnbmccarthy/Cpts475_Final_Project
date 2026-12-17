@@ -1,0 +1,37 @@
+region,season,n,mean,median,p75,share_unhealthy
+Northwest,Winter,4142,8.0708,6.7,10.5,0.0019
+Northwest,Spring,4168,5.282,4.6,6.5125,0.0002
+Northwest,Summer,4326,7.6844,5.0,7.7,0.0243
+Northwest,Fall,4260,9.5727,6.7,11.1,0.02
+West,Winter,13226,9.5804,6.4,12.45,0.0244
+West,Spring,13343,5.9792,5.2,7.8,0.0002
+West,Summer,13590,9.004,6.8,10.2,0.0196
+West,Fall,13573,9.4017,6.9,11.5,0.0191
+Southwest,Winter,7938,7.9858,5.9,10.7,0.0082
+Southwest,Spring,8269,5.7221,4.8,7.0,0.0022
+Southwest,Summer,8214,7.7092,6.2,8.7875,0.0084
+Southwest,Fall,8176,6.8554,5.7,8.5,0.0017
+Northern Rockies and Plains,Winter,6381,4.8398,3.5,6.65,0.0003
+Northern Rockies and Plains,Spring,6296,4.4605,3.6,5.4,0.0044
+Northern Rockies and Plains,Summer,6434,8.6733,5.85,10.0,0.0263
+Northern Rockies and Plains,Fall,6424,6.7718,4.3,7.5,0.0182
+Upper Midwest,Winter,8401,8.7016,7.6,11.3,0.0011
+Upper Midwest,Spring,8605,6.6384,5.6,8.8,0.0014
+Upper Midwest,Summer,8479,10.2491,7.8,11.55,0.0196
+Upper Midwest,Fall,8562,7.1123,6.2,9.2,0.0014
+Ohio Valley,Winter,13215,8.2427,7.3,10.3,0.0002
+Ohio Valley,Spring,13499,7.3048,6.575,9.2,0.0003
+Ohio Valley,Summer,13549,10.3659,8.5,11.9,0.0106
+Ohio Valley,Fall,13331,7.4435,6.8,9.3,0.0007
+South,Winter,9217,7.9634,7.0,9.9,0.0016
+South,Spring,9475,9.3364,8.2,11.4,0.0036
+South,Summer,9417,10.2132,9.05,12.35,0.0023
+South,Fall,9260,8.3369,7.5,10.3625,0.0008
+Southeast,Winter,9211,7.6202,6.7,9.1,0.0014
+Southeast,Spring,9204,7.823,7.1,9.45,0.0013
+Southeast,Summer,9290,8.4236,7.3,9.9,0.0043
+Southeast,Fall,8867,7.2094,6.5,8.8,0.0005
+Northeast,Winter,14661,7.6106,6.5,9.65,0.0005
+Northeast,Spring,14868,5.9179,5.2,7.6,0.0001
+Northeast,Summer,14798,9.2588,7.4417,10.5,0.0141
+Northeast,Fall,14759,6.2786,5.55,7.8,0.0006

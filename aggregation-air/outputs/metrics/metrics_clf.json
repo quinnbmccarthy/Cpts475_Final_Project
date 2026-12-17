@@ -1,0 +1,266 @@
+{
+  "_meta": {
+    "cores": 5,
+    "notebook": "06_aqi_classification",
+    "run_mode": "normal"
+  },
+  "class_balance": {
+    "train": {
+      "pos": 1707,
+      "n": 214897
+    },
+    "val": {
+      "pos": 342,
+      "n": 87346
+    },
+    "test": {
+      "pos": 189,
+      "n": 43574
+    }
+  },
+  "models": {
+    "persistence": {
+      "config": {
+        "score": "pm25_lag1",
+        "fit_rows": "none",
+        "threshold": 34.0
+      },
+      "config_hash": "322b5b18148a48e0",
+      "threshold": 34.0,
+      "threshold_source": "val",
+      "val": {
+        "precision": 0.2850678733031674,
+        "recall": 0.3684210526315789,
+        "f1": 0.32142857142857145,
+        "roc_auc": 0.8888478878836249,
+        "pr_auc": 0.2190670635099363,
+        "positive_rate": 0.0039154626428227965,
+        "threshold": 34.0,
+        "confusion": {
+          "tn": 86688,
+          "fp": 316,
+          "fn": 216,
+          "tp": 126
+        },
+        "n": 87346
+      },
+      "test": {
+        "precision": 0.4339622641509434,
+        "recall": 0.48677248677248675,
+        "f1": 0.45885286783042395,
+        "roc_auc": 0.9387408663540968,
+        "pr_auc": 0.35376167773270395,
+        "positive_rate": 0.004337448937439758,
+        "threshold": 34.0,
+        "confusion": {
+          "tn": 43265,
+          "fp": 120,
+          "fn": 97,
+          "tp": 92
+        },
+        "n": 43574
+      },
+      "final_fit_seconds": 0.06
+    },
+    "logistic": {
+      "config": {
+        "C": 10.0,
+        "fit_rows": "train+val",
+        "threshold": 0.9935418367385864
+      },
+      "config_hash": "788a211702a4c1d2",
+      "threshold": 0.9935418367385864,
+      "threshold_source": "val",
+      "val": {
+        "precision": 0.2465437788018433,
+        "recall": 0.3128654970760234,
+        "f1": 0.2757731958762887,
+        "roc_auc": 0.9117029740650493,
+        "pr_auc": 0.1840038472476037,
+        "positive_rate": 0.0039154626428227965,
+        "threshold": 0.9935418367385864,
+        "confusion": {
+          "tn": 86677,
+          "fp": 327,
+          "fn": 235,
+          "tp": 107
+        },
+        "n": 87346
+      },
+      "test": {
+        "precision": 0.38953488372093026,
+        "recall": 0.3544973544973545,
+        "f1": 0.37119113573407203,
+        "roc_auc": 0.95297127417676,
+        "pr_auc": 0.2692780733244736,
+        "positive_rate": 0.004337448937439758,
+        "threshold": 0.9935418367385864,
+        "confusion": {
+          "tn": 43280,
+          "fp": 105,
+          "fn": 122,
+          "tp": 67
+        },
+        "n": 43574
+      },
+      "final_fit_seconds": 1.19
+    },
+    "rf": {
+      "config": {
+        "n_estimators": 200,
+        "max_depth": 20,
+        "min_samples_leaf": 5,
+        "fit_rows": "train+val",
+        "threshold": 0.6050159998332948
+      },
+      "config_hash": "82174790c2a7f626",
+      "threshold": 0.6050159998332948,
+      "threshold_source": "val",
+      "val": {
+        "precision": 0.35714285714285715,
+        "recall": 0.3508771929824561,
+        "f1": 0.35398230088495575,
+        "roc_auc": 0.8967620901210162,
+        "pr_auc": 0.27681605603998416,
+        "positive_rate": 0.0039154626428227965,
+        "threshold": 0.6050159998332948,
+        "confusion": {
+          "tn": 86788,
+          "fp": 216,
+          "fn": 222,
+          "tp": 120
+        },
+        "n": 87346
+      },
+      "test": {
+        "precision": 0.4246575342465753,
+        "recall": 0.49206349206349204,
+        "f1": 0.45588235294117646,
+        "roc_auc": 0.9383445745091474,
+        "pr_auc": 0.43153449211765355,
+        "positive_rate": 0.004337448937439758,
+        "threshold": 0.6050159998332948,
+        "confusion": {
+          "tn": 43259,
+          "fp": 126,
+          "fn": 96,
+          "tp": 93
+        },
+        "n": 43574
+      },
+      "final_fit_seconds": 22.83
+    },
+    "xgb": {
+      "config": {
+        "n_estimators": 400,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "min_child_weight": 10,
+        "scale_pos_weight": 146.507565,
+        "fit_rows": "train+val",
+        "threshold": 0.9141827821731567
+      },
+      "config_hash": "fe606fa795b3ab10",
+      "threshold": 0.9141827821731567,
+      "threshold_source": "val",
+      "val": {
+        "precision": 0.36824324324324326,
+        "recall": 0.31871345029239767,
+        "f1": 0.34169278996865204,
+        "roc_auc": 0.8986433473113155,
+        "pr_auc": 0.27838305106378325,
+        "positive_rate": 0.0039154626428227965,
+        "threshold": 0.9141827821731567,
+        "confusion": {
+          "tn": 86817,
+          "fp": 187,
+          "fn": 233,
+          "tp": 109
+        },
+        "n": 87346
+      },
+      "test": {
+        "precision": 0.37184115523465705,
+        "recall": 0.544973544973545,
+        "f1": 0.44206008583690987,
+        "roc_auc": 0.9395804635864564,
+        "pr_auc": 0.4216320049117399,
+        "positive_rate": 0.004337448937439758,
+        "threshold": 0.9141827821731567,
+        "confusion": {
+          "tn": 43211,
+          "fp": 174,
+          "fn": 86,
+          "tp": 103
+        },
+        "n": 43574
+      },
+      "final_fit_seconds": 5.14
+    }
+  },
+  "best_model": "xgb",
+  "features": [
+    "pm25_lag1",
+    "pm25_lag2",
+    "pm25_lag3",
+    "pm25_lag4",
+    "pm25_lag5",
+    "pm25_lag6",
+    "pm25_lag7",
+    "roll3_mean",
+    "roll3_std",
+    "roll3_min",
+    "roll3_max",
+    "roll7_mean",
+    "roll7_std",
+    "roll7_min",
+    "roll7_max",
+    "o3_lag1",
+    "co_lag1",
+    "no2_lag1",
+    "so2_lag1",
+    "temp_lag1",
+    "rh_lag1",
+    "u_lag1",
+    "v_lag1",
+    "month",
+    "dow",
+    "doy_sin",
+    "doy_cos",
+    "season",
+    "lat",
+    "lon",
+    "region_Northwest",
+    "region_West",
+    "region_Southwest",
+    "region_Northern_Rockies_and_Plains",
+    "region_Upper_Midwest",
+    "region_Ohio_Valley",
+    "region_South",
+    "region_Southeast",
+    "region_Northeast",
+    "pm25_lag2_missing",
+    "pm25_lag3_missing",
+    "pm25_lag4_missing",
+    "pm25_lag5_missing",
+    "pm25_lag6_missing",
+    "pm25_lag7_missing",
+    "roll3_mean_missing",
+    "roll3_std_missing",
+    "roll3_min_missing",
+    "roll3_max_missing",
+    "roll7_mean_missing",
+    "roll7_std_missing",
+    "roll7_min_missing",
+    "roll7_max_missing",
+    "o3_lag1_missing",
+    "co_lag1_missing",
+    "no2_lag1_missing",
+    "so2_lag1_missing",
+    "temp_lag1_missing",
+    "rh_lag1_missing",
+    "u_lag1_missing",
+    "v_lag1_missing"
+  ],
+  "runtime_seconds": 111.5
+}

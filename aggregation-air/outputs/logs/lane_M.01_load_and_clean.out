@@ -1,0 +1,14 @@
+
+===== 2026-12-16T12:26:13-08:00 attempt 1: C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=aa475 --ExecutePreprocessor.timeout=7200 --inplace C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\01_load_and_clean.ipynb
+[NbConvertApp] Converting notebook C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\01_load_and_clean.ipynb to notebook
+C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 39984 bytes to C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\01_load_and_clean.ipynb
+
+===== 2026-12-16T12:27:57-08:00 attempt 1: C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=aa475 --ExecutePreprocessor.timeout=7200 --inplace C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\01_load_and_clean.ipynb
+[NbConvertApp] Converting notebook C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\01_load_and_clean.ipynb to notebook
+C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 36888 bytes to C:\Users\Quinn\Documents\GitHub\Cpt_s 475 data science\aggregation-air\notebooks\01_load_and_clean.ipynb

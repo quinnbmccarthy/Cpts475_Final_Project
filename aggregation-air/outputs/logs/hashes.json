@@ -1,0 +1,26 @@
+{
+  "processed/cleaned.parquet": {
+    "sha256": "1c35a8e2ac9a04edaf1a0959cd9d56c77f1278726d8b3134b52b545073bd933a",
+    "bytes": 8280986
+  },
+  "processed/features.parquet": {
+    "sha256": "14bc14ae48e66a8827b6f5419e6150dc42cbd5048997d6a17510d550520f529a",
+    "bytes": 21092055
+  },
+  "tables/clf_preds.parquet": {
+    "sha256": "93f865767984fe8a4d5b1a9c073c3ae4af77f3ca553f496d5bf0a6ab555b3db0",
+    "bytes": 2940501
+  },
+  "tables/preds_regression.parquet": {
+    "sha256": "869f24aa55da479a7d397bd800115821a4005915a08965639cf8b34fdc0c88ac",
+    "bytes": 2165234
+  },
+  "tables/preds_ts.parquet": {
+    "sha256": "fee5064079fba4c282ba0d554abdabcf20e58ba357f73fb39190bd44e96fdc5a",
+    "bytes": 74143
+  },
+  "tables/preds_ts_partial.parquet": {
+    "sha256": "da742d2a861bba1742d6821e84ed1ec3f2dedcd9e507d82ed0b286c76d0e60de",
+    "bytes": 67780
+  }
+}

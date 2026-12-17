@@ -1,0 +1,10 @@
+{
+  "config": {
+    "model": "baseline",
+    "fallback": "region_month_mean"
+  },
+  "config_hash": "7fae273ae3cd4807",
+  "timestamp": "2026-12-16T12:48:56-08:00",
+  "n_test_rows": 43574,
+  "reexec_count": 0
+}

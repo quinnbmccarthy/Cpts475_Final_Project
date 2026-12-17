@@ -1,0 +1,98 @@
+{
+  "_meta": {
+    "cores": 5,
+    "notebook": "02_eda_and_visualization",
+    "run_mode": "normal"
+  },
+  "kruskal": {
+    "season": {
+      "H": 8687.807485953139,
+      "p": 0.0,
+      "epsilon2": 0.024863011404250783,
+      "k": 4,
+      "n": 349428,
+      "group_medians": {
+        "Winter": 6.6,
+        "Spring": 5.75,
+        "Summer": 7.4,
+        "Fall": 6.3
+      }
+    },
+    "region": {
+      "H": 17577.530965211157,
+      "p": 0.0,
+      "epsilon2": 0.05030387166764777,
+      "k": 9,
+      "n": 349428,
+      "group_medians": {
+        "Northwest": 5.6,
+        "West": 6.2625,
+        "Southwest": 5.65,
+        "Northern Rockies and Plains": 4.25,
+        "Upper Midwest": 6.8,
+        "Ohio Valley": 7.266666666666667,
+        "South": 7.95,
+        "Southeast": 6.9,
+        "Northeast": 6.1
+      }
+    }
+  },
+  "figures": {
+    "eda_national_daily.png": {
+      "finite": true
+    },
+    "eda_season_region.png": {
+      "finite": true
+    },
+    "eda_map_mean.png": {
+      "finite": true
+    },
+    "eda_map_unhealthy_share.png": {
+      "finite": true
+    },
+    "eda_spearman.png": {
+      "finite": true
+    },
+    "eda_stl.png": {
+      "finite": true
+    },
+    "eda_dow.png": {
+      "finite": true
+    }
+  },
+  "national_series": {
+    "start": "2021-01-01",
+    "end": "2024-12-31",
+    "n_days": 1461,
+    "max_gap_days": 0
+  },
+  "stl_site": "191530030",
+  "stl": {
+    "region": "Upper Midwest",
+    "completeness": 1.0,
+    "interpolated_days": 0,
+    "period": 365,
+    "variance_share": {
+      "Trend": 0.02655508755165575,
+      "Seasonal (period 365 d)": 0.33534012727827,
+      "Residual": 0.5805897762782934
+    }
+  },
+  "data": {
+    "site_days": 349428,
+    "sites": 248,
+    "share_unhealthy": 0.006476298407683414,
+    "mean_pm25": 7.865344601272175,
+    "median_pm25": 6.5
+  },
+  "dow_mean": {
+    "Mon": 7.7022,
+    "Tue": 7.9511,
+    "Wed": 8.1772,
+    "Thu": 7.9984,
+    "Fri": 7.8093,
+    "Sat": 7.7581,
+    "Sun": 7.6638
+  },
+  "runtime_seconds": 4.3
+}
